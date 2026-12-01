@@ -101,10 +101,10 @@
 <td align="center" width="20%"><a href="https://github.com/agentscope-ai/agentscope"><img src="https://github.com/agentscope-ai.png?size=48" width="24" height="24" alt="agentscope-ai"/><br/><b>agentscope</b></a>&nbsp;·&nbsp;⭐37k<br/><sub>代码合并&nbsp;<b>2</b>&nbsp;·&nbsp;问题获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/openai/openai-agents-python"><img src="https://github.com/openai.png?size=48" width="24" height="24" alt="openai"/><br/><b>openai‑agents‑python</b></a>&nbsp;·&nbsp;⭐31k<br/><sub>问题获修&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/mastra-ai/mastra"><img src="https://github.com/mastra-ai.png?size=48" width="24" height="24" alt="mastra-ai"/><br/><b>mastra</b></a>&nbsp;·&nbsp;⭐30k<br/><sub>问题获修&nbsp;<b>4</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/microsoft/semantic-kernel"><img src="https://github.com/microsoft.png?size=48" width="24" height="24" alt="microsoft"/><br/><b>semantic‑kernel</b></a>&nbsp;·&nbsp;⭐29k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/PrefectHQ/fastmcp"><img src="https://github.com/PrefectHQ.png?size=48" width="24" height="24" alt="PrefectHQ"/><br/><b>fastmcp</b></a>&nbsp;·&nbsp;⭐29k<br/><sub>代码合并&nbsp;<b>17</b>&nbsp;·&nbsp;问题获修&nbsp;<b>5</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/PrefectHQ/fastmcp"><img src="https://github.com/PrefectHQ.png?size=48" width="24" height="24" alt="PrefectHQ"/><br/><b>fastmcp</b></a>&nbsp;·&nbsp;⭐29k<br/><sub>代码合并&nbsp;<b>17</b>&nbsp;·&nbsp;问题获修&nbsp;<b>5</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/microsoft/semantic-kernel"><img src="https://github.com/microsoft.png?size=48" width="24" height="24" alt="microsoft"/><br/><b>semantic‑kernel</b></a>&nbsp;·&nbsp;⭐29k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/comet-ml/opik"><img src="https://github.com/comet-ml.png?size=48" width="24" height="24" alt="comet-ml"/><br/><b>opik</b></a>&nbsp;·&nbsp;⭐24k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/tornadoweb/tornado"><img src="https://github.com/tornadoweb.png?size=48" width="24" height="24" alt="tornadoweb"/><br/><b>tornado</b></a>&nbsp;·&nbsp;⭐22k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/bokeh/bokeh"><img src="https://github.com/bokeh.png?size=48" width="24" height="24" alt="bokeh"/><br/><b>bokeh</b></a>&nbsp;·&nbsp;⭐20k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
@@ -113,9 +113,9 @@
 <tr>
 <td align="center" width="20%"><a href="https://github.com/e2b-dev/E2B"><img src="https://github.com/e2b-dev.png?size=48" width="24" height="24" alt="e2b-dev"/><br/><b>E2B</b></a>&nbsp;·&nbsp;⭐15k<br/><sub>问题获修&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/redis/redis-py"><img src="https://github.com/redis.png?size=48" width="24" height="24" alt="redis"/><br/><b>redis‑py</b></a>&nbsp;·&nbsp;⭐14k<br/><sub>代码合并&nbsp;<b>4</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/Arize-ai/phoenix"><img src="https://github.com/Arize-ai.png?size=48" width="24" height="24" alt="Arize-ai"/><br/><b>phoenix</b></a>&nbsp;·&nbsp;⭐12k<br/><sub>代码合并&nbsp;<b>1</b>&nbsp;·&nbsp;问题获修&nbsp;<b>3</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/Arize-ai/phoenix"><img src="https://github.com/Arize-ai.png?size=48" width="24" height="24" alt="Arize-ai"/><br/><b>phoenix</b></a>&nbsp;·&nbsp;⭐13k<br/><sub>代码合并&nbsp;<b>1</b>&nbsp;·&nbsp;问题获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/mcp-use/mcp-use"><img src="https://github.com/mcp-use.png?size=48" width="24" height="24" alt="mcp-use"/><br/><b>mcp‑use</b></a>&nbsp;·&nbsp;⭐11k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/Fei-Craft/DS-Bot"><img src="https://github.com/Fei-Craft.png?size=48" width="24" height="24" alt="Fei-Craft"/><br/><b>DS‑Bot</b></a>&nbsp;·&nbsp;⭐9k<br/><sub>问题获修&nbsp;<b>4</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/Fei-Craft/DS-Bot"><img src="https://github.com/Fei-Craft.png?size=48" width="24" height="24" alt="Fei-Craft"/><br/><b>DS‑Bot</b></a>&nbsp;·&nbsp;⭐10k<br/><sub>问题获修&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://github.com/strands-agents/harness-sdk"><img src="https://github.com/strands-agents.png?size=48" width="24" height="24" alt="strands-agents"/><br/><b>harness‑sdk</b></a>&nbsp;·&nbsp;⭐9k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=48" width="24" height="24" alt="aksiksi"/><br/><b>compose2nix</b></a>&nbsp;·&nbsp;⭐919<br/><sub>代码合并&nbsp;<b>4</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=48" width="24" height="24" alt="rsi-gear"/><br/><b>gear</b></a>&nbsp;·&nbsp;⭐560<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=48" width="24" height="24" alt="rsi-gear"/><br/><b>gear</b></a>&nbsp;·&nbsp;⭐562<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=48" width="24" height="24" alt="reportportal"/><br/><b>client‑Python</b></a>&nbsp;·&nbsp;⭐46<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
