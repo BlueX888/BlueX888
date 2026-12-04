@@ -85,7 +85,7 @@
 <tr>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/langgenius/dify"><img src="https://github.com/langgenius.png?size=48" width="24" height="24" alt="langgenius"/><br/><b>dify</b></a>&nbsp;·&nbsp;⭐162k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=48" width="24" height="24" alt="infiniflow"/><br/><b>ragflow</b></a>&nbsp;·&nbsp;⭐95k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
-<td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=48" width="24" height="24" alt="modelcontextprotocol"/><br/><b>servers</b></a>&nbsp;·&nbsp;⭐92k<br/><sub>问题获修&nbsp;<b>3</b></sub></td>
+<td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=48" width="24" height="24" alt="modelcontextprotocol"/><br/><b>servers</b></a>&nbsp;·&nbsp;⭐93k<br/><sub>问题获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/sveltejs/svelte"><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" alt="sveltejs"/><br/><b>svelte</b></a>&nbsp;·&nbsp;⭐90k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=48" width="24" height="24" alt="bytedance"/><br/><b>deer‑flow</b></a>&nbsp;·&nbsp;⭐86k<br/><sub>代码合并&nbsp;<b>27</b>&nbsp;·&nbsp;问题获修&nbsp;<b>7</b></sub></td>
 </tr>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://github.com/OpenHands/software-agent-sdk"><img src="https://github.com/OpenHands.png?size=48" width="24" height="24" alt="OpenHands"/><br/><b>software‑agent‑sdk</b></a>&nbsp;·&nbsp;⭐1k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=48" width="24" height="24" alt="aksiksi"/><br/><b>compose2nix</b></a>&nbsp;·&nbsp;⭐921<br/><sub>代码合并&nbsp;<b>4</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=48" width="24" height="24" alt="aksiksi"/><br/><b>compose2nix</b></a>&nbsp;·&nbsp;⭐925<br/><sub>代码合并&nbsp;<b>4</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=48" width="24" height="24" alt="rsi-gear"/><br/><b>gear</b></a>&nbsp;·&nbsp;⭐575<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=48" width="24" height="24" alt="reportportal"/><br/><b>client‑Python</b></a>&nbsp;·&nbsp;⭐46<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 </tr>
