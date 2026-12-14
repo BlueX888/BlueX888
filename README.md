@@ -85,21 +85,21 @@
 <tr>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/langgenius/dify"><img src="https://github.com/langgenius.png?size=48" width="24" height="24" alt="langgenius"/><br/><b>dify</b></a>&nbsp;·&nbsp;⭐163k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/mui/material-ui"><img src="https://github.com/mui.png?size=48" width="24" height="24" alt="mui"/><br/><b>material‑ui</b></a>&nbsp;·&nbsp;⭐99k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=48" width="24" height="24" alt="infiniflow"/><br/><b>ragflow</b></a>&nbsp;·&nbsp;⭐95k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
+<td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=48" width="24" height="24" alt="infiniflow"/><br/><b>ragflow</b></a>&nbsp;·&nbsp;⭐96k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=48" width="24" height="24" alt="modelcontextprotocol"/><br/><b>servers</b></a>&nbsp;·&nbsp;⭐93k<br/><sub>问题获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/sveltejs/svelte"><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" alt="sveltejs"/><br/><b>svelte</b></a>&nbsp;·&nbsp;⭐90k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=48" width="24" height="24" alt="bytedance"/><br/><b>deer‑flow</b></a>&nbsp;·&nbsp;⭐86k<br/><sub>代码合并&nbsp;<b>28</b>&nbsp;·&nbsp;问题获修&nbsp;<b>7</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/socketio/socket.io"><img src="https://github.com/socketio.png?size=48" width="24" height="24" alt="socketio"/><br/><b>socket.io</b></a>&nbsp;·&nbsp;⭐63k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/sharkdp/bat"><img src="https://github.com/sharkdp.png?size=48" width="24" height="24" alt="sharkdp"/><br/><b>bat</b></a>&nbsp;·&nbsp;⭐62k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/crewAIInc/crewAI"><img src="https://github.com/crewAIInc.png?size=48" width="24" height="24" alt="crewAIInc"/><br/><b>crewAI</b></a>&nbsp;·&nbsp;⭐62k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/sharkdp/bat"><img src="https://github.com/sharkdp.png?size=48" width="24" height="24" alt="sharkdp"/><br/><b>bat</b></a>&nbsp;·&nbsp;⭐62k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/vuejs/core"><img src="https://github.com/vuejs.png?size=48" width="24" height="24" alt="vuejs"/><br/><b>core</b></a>&nbsp;·&nbsp;⭐55k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://github.com/agno-agi/agno"><img src="https://github.com/agno-agi.png?size=48" width="24" height="24" alt="agno-agi"/><br/><b>agno</b></a>&nbsp;·&nbsp;⭐43k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/trpc/trpc"><img src="https://github.com/trpc.png?size=48" width="24" height="24" alt="trpc"/><br/><b>trpc</b></a>&nbsp;·&nbsp;⭐41k<br/><sub>代码合并&nbsp;<b>3</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/agentscope-ai/agentscope"><img src="https://github.com/agentscope-ai.png?size=48" width="24" height="24" alt="agentscope-ai"/><br/><b>agentscope</b></a>&nbsp;·&nbsp;⭐37k<br/><sub>代码合并&nbsp;<b>2</b>&nbsp;·&nbsp;问题获修&nbsp;<b>3</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/agentscope-ai/agentscope"><img src="https://github.com/agentscope-ai.png?size=48" width="24" height="24" alt="agentscope-ai"/><br/><b>agentscope</b></a>&nbsp;·&nbsp;⭐38k<br/><sub>代码合并&nbsp;<b>2</b>&nbsp;·&nbsp;问题获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/pnpm/pnpm"><img src="https://github.com/pnpm.png?size=48" width="24" height="24" alt="pnpm"/><br/><b>pnpm</b></a>&nbsp;·&nbsp;⭐37k<br/><sub>代码合并&nbsp;<b>7</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/jqlang/jq"><img src="https://github.com/jqlang.png?size=48" width="24" height="24" alt="jqlang"/><br/><b>jq</b></a>&nbsp;·&nbsp;⭐37k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 </tr>
@@ -143,7 +143,7 @@
 <td align="center" width="20%"><a href="https://github.com/OpenBMB/StaffDeck"><img src="https://github.com/OpenBMB.png?size=48" width="24" height="24" alt="OpenBMB"/><br/><b>StaffDeck</b></a>&nbsp;·&nbsp;⭐2k<br/><sub>代码合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/OpenHands/software-agent-sdk"><img src="https://github.com/OpenHands.png?size=48" width="24" height="24" alt="OpenHands"/><br/><b>software‑agent‑sdk</b></a>&nbsp;·&nbsp;⭐2k<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="20%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=48" width="24" height="24" alt="aksiksi"/><br/><b>compose2nix</b></a>&nbsp;·&nbsp;⭐932<br/><sub>代码合并&nbsp;<b>4</b></sub></td>
-<td align="center" width="20%"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=48" width="24" height="24" alt="rsi-gear"/><br/><b>gear</b></a>&nbsp;·&nbsp;⭐677<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="20%"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=48" width="24" height="24" alt="rsi-gear"/><br/><b>gear</b></a>&nbsp;·&nbsp;⭐698<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=48" width="24" height="24" alt="reportportal"/><br/><b>client‑Python</b></a>&nbsp;·&nbsp;⭐46<br/><sub>代码合并&nbsp;<b>1</b></sub></td>
