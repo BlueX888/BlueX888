@@ -560,19 +560,23 @@ def render_wall(ordered):
     rows = []
     for i in range(0, len(ordered), per_row):
         cells = []
-        for repo, merged, fixed in ordered[i:i + per_row]:
+        row = ordered[i:i + per_row]
+        base, extra = divmod(per_row, len(row))
+        # 末行不足四格时平分整行；剩三格时让中间一格跨两列。
+        for j, (repo, merged, fixed) in enumerate(row):
+            span = base + (extra if j == len(row) // 2 else 0)
+            colspan = f' colspan="{span}"' if span > 1 else ""
             owner, name = repo["nameWithOwner"].split("/", 1)
             url, stars = repo["url"], fmt_stars(repo["stargazerCount"])
-            bits = []
+            bits = [f"★&nbsp;{stars}"]
             if merged:
-                bits.append(f"代码合并&nbsp;<b>{merged}</b>")
+                bits.append(f"合并&nbsp;<b>{merged}</b>")
             if fixed:
-                bits.append(f"问题获修&nbsp;<b>{fixed}</b>")
-            # 星标和头像同行，仓库名独占一行，窄列允许在连字符和统计项之间换行。
+                bits.append(f"获修&nbsp;<b>{fixed}</b>")
             cells.append(
-                f'<td align="center" width="{100 // per_row}%">{spacer if i == 0 else ""}<a href="{url}"><img src="{avatar(owner, 48)}" '
-                f'width="24" height="24" alt="{owner}"/></a> ⭐{stars}<br/>'
-                f'<a href="{url}"><b>{name}</b></a>'
+                f'<td align="center" width="{100 * span // per_row}%"{colspan}>{spacer if i == 0 else ""}'
+                f'<a href="{url}"><img src="{avatar(owner, 56)}" width="28" height="28" alt="{owner}"/>'
+                f'<br/><b>{name}</b></a>'
                 f'<br/><sub>{" · ".join(bits)}</sub></td>'
             )
         rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
