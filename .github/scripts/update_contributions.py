@@ -20,7 +20,7 @@ USER = "BlueX888"
 START, END = "<!--START_SECTION:contributions-->", "<!--END_SECTION:contributions-->"
 BUG_START, BUG_END = "<!--START_SECTION:bug-stats-->", "<!--END_SECTION:bug-stats-->"
 # 头像墙每行最多几个仓库，再多就均分成几行，免得在主页上被挤扁
-WALL_PER_ROW = 5
+WALL_PER_ROW = 4
 # 与 pr-tracker 的 homepage_sync.py 同一口径：区块里每个 PR 至少要有一个 markdown 形式的 `(…/pull/N)` 链接
 # （render_entry 把它写在 HTML 注释里，页面上不显示）
 PR_LINK = re.compile(r"\((https://github\.com/[^)\s]+/pull/\d+)\)")
@@ -568,12 +568,12 @@ def render_wall(ordered):
                 bits.append(f"代码合并&nbsp;<b>{merged}</b>")
             if fixed:
                 bits.append(f"问题获修&nbsp;<b>{fixed}</b>")
-            # 头像单独一行：浏览器总能在行内图片后折行，和名字放一行时长名字会把头像挤上去。
-            # 名字一行用 &nbsp; 与不换行连字符（U+2011），不会被挤折。
+            # 星标和头像同行，仓库名独占一行，窄列允许在连字符和统计项之间换行。
             cells.append(
                 f'<td align="center" width="{100 // per_row}%">{spacer if i == 0 else ""}<a href="{url}"><img src="{avatar(owner, 48)}" '
-                f'width="24" height="24" alt="{owner}"/><br/><b>{name.replace("-", "‑")}</b></a>&nbsp;·&nbsp;⭐{stars}'
-                f'<br/><sub>{"&nbsp;·&nbsp;".join(bits)}</sub></td>'
+                f'width="24" height="24" alt="{owner}"/></a> ⭐{stars}<br/>'
+                f'<a href="{url}"><b>{name}</b></a>'
+                f'<br/><sub>{" · ".join(bits)}</sub></td>'
             )
         rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
     # 一张表、多行，各列上下对齐
