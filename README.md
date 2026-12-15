@@ -97,7 +97,7 @@
 <tr>
 <td align="center" width="25%"><a href="https://github.com/sharkdp/bat"><img src="https://github.com/sharkdp.png?size=56" width="28" height="28" alt="sharkdp"/><br/><b>bat</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/vuejs/core"><img src="https://github.com/vuejs.png?size=56" width="28" height="28" alt="vuejs"/><br/><b>core</b></a><br/><sub>★&nbsp;55k · 合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/agno-agi/agno"><img src="https://github.com/agno-agi.png?size=56" width="28" height="28" alt="agno-agi"/><br/><b>agno</b></a><br/><sub>★&nbsp;43k · 合并&nbsp;<b>3</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/agno-agi/agno"><img src="https://github.com/agno-agi.png?size=56" width="28" height="28" alt="agno-agi"/><br/><b>agno</b></a><br/><sub>★&nbsp;44k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/trpc/trpc"><img src="https://github.com/trpc.png?size=56" width="28" height="28" alt="trpc"/><br/><b>trpc</b></a><br/><sub>★&nbsp;41k · 合并&nbsp;<b>3</b></sub></td>
 </tr>
 <tr>
@@ -149,7 +149,7 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;932 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;698 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;713 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
