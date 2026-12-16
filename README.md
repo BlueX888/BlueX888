@@ -84,7 +84,7 @@
 <table>
 <tr>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/langgenius/dify"><img src="https://github.com/langgenius.png?size=56" width="28" height="28" alt="langgenius"/><br/><b>dify</b></a><br/><sub>★&nbsp;163k · 合并&nbsp;<b>3</b></sub></td>
-<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/mui/material-ui"><img src="https://github.com/mui.png?size=56" width="28" height="28" alt="mui"/><br/><b>material-ui</b></a><br/><sub>★&nbsp;99k · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/mui/material-ui"><img src="https://github.com/mui.png?size=56" width="28" height="28" alt="mui"/><br/><b>material-ui</b></a><br/><sub>★&nbsp;100k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;96k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>servers</b></a><br/><sub>★&nbsp;93k · 获修&nbsp;<b>3</b></sub></td>
 </tr>
@@ -102,7 +102,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/agentscope-ai/agentscope"><img src="https://github.com/agentscope-ai.png?size=56" width="28" height="28" alt="agentscope-ai"/><br/><b>agentscope</b></a><br/><sub>★&nbsp;38k · 合并&nbsp;<b>2</b> · 获修&nbsp;<b>3</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/pnpm/pnpm"><img src="https://github.com/pnpm.png?size=56" width="28" height="28" alt="pnpm"/><br/><b>pnpm</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>7</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/pnpm/pnpm"><img src="https://github.com/pnpm.png?size=56" width="28" height="28" alt="pnpm"/><br/><b>pnpm</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>8</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/jqlang/jq"><img src="https://github.com/jqlang.png?size=56" width="28" height="28" alt="jqlang"/><br/><b>jq</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/openai/openai-agents-python"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-python</b></a><br/><sub>★&nbsp;31k · 获修&nbsp;<b>1</b></sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="center" width="25%"><a href="https://github.com/mastra-ai/mastra"><img src="https://github.com/mastra-ai.png?size=56" width="28" height="28" alt="mastra-ai"/><br/><b>mastra</b></a><br/><sub>★&nbsp;30k · 获修&nbsp;<b>4</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/PrefectHQ/fastmcp"><img src="https://github.com/PrefectHQ.png?size=56" width="28" height="28" alt="PrefectHQ"/><br/><b>fastmcp</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>18</b> · 获修&nbsp;<b>5</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/microsoft/semantic-kernel"><img src="https://github.com/microsoft.png?size=56" width="28" height="28" alt="microsoft"/><br/><b>semantic-kernel</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/promptfoo/promptfoo"><img src="https://github.com/promptfoo.png?size=56" width="28" height="28" alt="promptfoo"/><br/><b>promptfoo</b></a><br/><sub>★&nbsp;28k · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/promptfoo/promptfoo"><img src="https://github.com/promptfoo.png?size=56" width="28" height="28" alt="promptfoo"/><br/><b>promptfoo</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/rollup/rollup"><img src="https://github.com/rollup.png?size=56" width="28" height="28" alt="rollup"/><br/><b>rollup</b></a><br/><sub>★&nbsp;26k · 合并&nbsp;<b>1</b></sub></td>
@@ -125,13 +125,13 @@
 <td align="center" width="25%"><a href="https://github.com/e2b-dev/E2B"><img src="https://github.com/e2b-dev.png?size=56" width="28" height="28" alt="e2b-dev"/><br/><b>E2B</b></a><br/><sub>★&nbsp;15k · 获修&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/redis/redis-py"><img src="https://github.com/redis.png?size=56" width="28" height="28" alt="redis"/><br/><b>redis-py</b></a><br/><sub>★&nbsp;14k · 合并&nbsp;<b>4</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/redis/redis-py"><img src="https://github.com/redis.png?size=56" width="28" height="28" alt="redis"/><br/><b>redis-py</b></a><br/><sub>★&nbsp;14k · 合并&nbsp;<b>5</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/Arize-ai/phoenix"><img src="https://github.com/Arize-ai.png?size=56" width="28" height="28" alt="Arize-ai"/><br/><b>phoenix</b></a><br/><sub>★&nbsp;13k · 合并&nbsp;<b>2</b> · 获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/mcp-use/mcp-use"><img src="https://github.com/mcp-use.png?size=56" width="28" height="28" alt="mcp-use"/><br/><b>mcp-use</b></a><br/><sub>★&nbsp;11k · 合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/Fei-Craft/DS-Bot"><img src="https://github.com/Fei-Craft.png?size=56" width="28" height="28" alt="Fei-Craft"/><br/><b>DS-Bot</b></a><br/><sub>★&nbsp;11k · 获修&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/strands-agents/harness-sdk"><img src="https://github.com/strands-agents.png?size=56" width="28" height="28" alt="strands-agents"/><br/><b>harness-sdk</b></a><br/><sub>★&nbsp;9k · 合并&nbsp;<b>5</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/strands-agents/harness-sdk"><img src="https://github.com/strands-agents.png?size=56" width="28" height="28" alt="strands-agents"/><br/><b>harness-sdk</b></a><br/><sub>★&nbsp;10k · 合并&nbsp;<b>5</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/napi-rs/napi-rs"><img src="https://github.com/napi-rs.png?size=56" width="28" height="28" alt="napi-rs"/><br/><b>napi-rs</b></a><br/><sub>★&nbsp;8k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/PyO3/maturin"><img src="https://github.com/PyO3.png?size=56" width="28" height="28" alt="PyO3"/><br/><b>maturin</b></a><br/><sub>★&nbsp;6k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/OpenBMB/PilotDeck"><img src="https://github.com/OpenBMB.png?size=56" width="28" height="28" alt="OpenBMB"/><br/><b>PilotDeck</b></a><br/><sub>★&nbsp;5k · 合并&nbsp;<b>1</b></sub></td>
@@ -139,7 +139,7 @@
 <tr>
 <td align="center" width="25%"><a href="https://github.com/modelcontextprotocol/rust-sdk"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>rust-sdk</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/openai/openai-agents-js"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-js</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>1</b> · 获修&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/agavra/tuicr"><img src="https://github.com/agavra.png?size=56" width="28" height="28" alt="agavra"/><br/><b>tuicr</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>9</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/agavra/tuicr"><img src="https://github.com/agavra.png?size=56" width="28" height="28" alt="agavra"/><br/><b>tuicr</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>11</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/UKGovernmentBEIS/inspect_ai"><img src="https://github.com/UKGovernmentBEIS.png?size=56" width="28" height="28" alt="UKGovernmentBEIS"/><br/><b>inspect_ai</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>2</b></sub></td>
 </tr>
 <tr>
@@ -149,18 +149,30 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;932 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;724 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;745 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
 
-<p align="center">代码合并 <b>132</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
+<p align="center">代码合并 <b>136</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
 
 <details>
 
 <summary><b>全部贡献</b>：代码合并：本人 PR 获合并 · 问题获修：本人报告或补丁获修复，未合并本人 PR · 成果不重复计数</summary>
 
 <br/>
+
+<p><code>2026-12-16</code> <img src="https://github.com/redis.png?size=40" width="16" height="16" alt="redis"/> <b>redis-py</b> · <a href="https://github.com/redis/redis-py/pull/4773">fix: read BZMOVE replies with their block time plus socket_timeout</a></p>
+<!-- (https://github.com/redis/redis-py/pull/4773) -->
+
+<p><code>2026-12-16</code> <img src="https://github.com/pnpm.png?size=40" width="16" height="16" alt="pnpm"/> <b>pnpm</b> · <a href="https://github.com/pnpm/pnpm/pull/19164">fix(get-pnpm): honor PNPM_CONFIG_HOME in wrapper config resolution</a></p>
+<!-- (https://github.com/pnpm/pnpm/pull/19164) -->
+
+<p><code>2026-12-16</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1079">fix(stdin): preserve no-prefix paths starting with diff prefix letters</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1079) -->
+
+<p><code>2026-12-16</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1078">fix(diff): accept blank context lines without space prefix</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1078) -->
 
 <p><code>2026-12-15</code> <img src="https://github.com/PrefectHQ.png?size=40" width="16" height="16" alt="PrefectHQ"/> <b>fastmcp</b> · <a href="https://github.com/PrefectHQ/fastmcp/pull/5865">fix(proxy): preserve component versions on proxied tools, resources and prompts</a></p>
 <!-- (https://github.com/PrefectHQ/fastmcp/pull/5865) -->
