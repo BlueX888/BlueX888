@@ -90,7 +90,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/sveltejs/svelte"><img src="https://github.com/sveltejs.png?size=56" width="28" height="28" alt="sveltejs"/><br/><b>svelte</b></a><br/><sub>★&nbsp;90k · 合并&nbsp;<b>2</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=56" width="28" height="28" alt="bytedance"/><br/><b>deer-flow</b></a><br/><sub>★&nbsp;86k · 合并&nbsp;<b>28</b> · 获修&nbsp;<b>7</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=56" width="28" height="28" alt="bytedance"/><br/><b>deer-flow</b></a><br/><sub>★&nbsp;87k · 合并&nbsp;<b>28</b> · 获修&nbsp;<b>7</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/socketio/socket.io"><img src="https://github.com/socketio.png?size=56" width="28" height="28" alt="socketio"/><br/><b>socket.io</b></a><br/><sub>★&nbsp;63k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/crewAIInc/crewAI"><img src="https://github.com/crewAIInc.png?size=56" width="28" height="28" alt="crewAIInc"/><br/><b>crewAI</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
@@ -108,7 +108,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/mastra-ai/mastra"><img src="https://github.com/mastra-ai.png?size=56" width="28" height="28" alt="mastra-ai"/><br/><b>mastra</b></a><br/><sub>★&nbsp;30k · 获修&nbsp;<b>4</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/PrefectHQ/fastmcp"><img src="https://github.com/PrefectHQ.png?size=56" width="28" height="28" alt="PrefectHQ"/><br/><b>fastmcp</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>17</b> · 获修&nbsp;<b>5</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/PrefectHQ/fastmcp"><img src="https://github.com/PrefectHQ.png?size=56" width="28" height="28" alt="PrefectHQ"/><br/><b>fastmcp</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>18</b> · 获修&nbsp;<b>5</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/microsoft/semantic-kernel"><img src="https://github.com/microsoft.png?size=56" width="28" height="28" alt="microsoft"/><br/><b>semantic-kernel</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/promptfoo/promptfoo"><img src="https://github.com/promptfoo.png?size=56" width="28" height="28" alt="promptfoo"/><br/><b>promptfoo</b></a><br/><sub>★&nbsp;28k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
@@ -128,7 +128,7 @@
 <td align="center" width="25%"><a href="https://github.com/redis/redis-py"><img src="https://github.com/redis.png?size=56" width="28" height="28" alt="redis"/><br/><b>redis-py</b></a><br/><sub>★&nbsp;14k · 合并&nbsp;<b>4</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/Arize-ai/phoenix"><img src="https://github.com/Arize-ai.png?size=56" width="28" height="28" alt="Arize-ai"/><br/><b>phoenix</b></a><br/><sub>★&nbsp;13k · 合并&nbsp;<b>2</b> · 获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/mcp-use/mcp-use"><img src="https://github.com/mcp-use.png?size=56" width="28" height="28" alt="mcp-use"/><br/><b>mcp-use</b></a><br/><sub>★&nbsp;11k · 合并&nbsp;<b>2</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Fei-Craft/DS-Bot"><img src="https://github.com/Fei-Craft.png?size=56" width="28" height="28" alt="Fei-Craft"/><br/><b>DS-Bot</b></a><br/><sub>★&nbsp;10k · 获修&nbsp;<b>4</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/Fei-Craft/DS-Bot"><img src="https://github.com/Fei-Craft.png?size=56" width="28" height="28" alt="Fei-Craft"/><br/><b>DS-Bot</b></a><br/><sub>★&nbsp;11k · 获修&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/strands-agents/harness-sdk"><img src="https://github.com/strands-agents.png?size=56" width="28" height="28" alt="strands-agents"/><br/><b>harness-sdk</b></a><br/><sub>★&nbsp;9k · 合并&nbsp;<b>5</b></sub></td>
@@ -139,7 +139,7 @@
 <tr>
 <td align="center" width="25%"><a href="https://github.com/modelcontextprotocol/rust-sdk"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>rust-sdk</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/openai/openai-agents-js"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-js</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>1</b> · 获修&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/agavra/tuicr"><img src="https://github.com/agavra.png?size=56" width="28" height="28" alt="agavra"/><br/><b>tuicr</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>8</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/agavra/tuicr"><img src="https://github.com/agavra.png?size=56" width="28" height="28" alt="agavra"/><br/><b>tuicr</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>9</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/UKGovernmentBEIS/inspect_ai"><img src="https://github.com/UKGovernmentBEIS.png?size=56" width="28" height="28" alt="UKGovernmentBEIS"/><br/><b>inspect_ai</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>2</b></sub></td>
 </tr>
 <tr>
@@ -149,18 +149,24 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;932 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;713 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;724 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
 
-<p align="center">代码合并 <b>130</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
+<p align="center">代码合并 <b>132</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
 
 <details>
 
 <summary><b>全部贡献</b>：代码合并：本人 PR 获合并 · 问题获修：本人报告或补丁获修复，未合并本人 PR · 成果不重复计数</summary>
 
 <br/>
+
+<p><code>2026-12-15</code> <img src="https://github.com/PrefectHQ.png?size=40" width="16" height="16" alt="PrefectHQ"/> <b>fastmcp</b> · <a href="https://github.com/PrefectHQ/fastmcp/pull/5865">fix(proxy): preserve component versions on proxied tools, resources and prompts</a></p>
+<!-- (https://github.com/PrefectHQ/fastmcp/pull/5865) -->
+
+<p><code>2026-12-15</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1077">fix(path): normalize dot-prefixed pathspecs</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1077) -->
 
 <p><code>2026-12-12</code> <img src="https://github.com/trpc.png?size=40" width="16" height="16" alt="trpc"/> <b>trpc</b> · <a href="https://github.com/trpc/trpc/pull/8250">fix(openapi): leave any/unknown output properties optional</a></p>
 <!-- (https://github.com/trpc/trpc/pull/8250) -->
