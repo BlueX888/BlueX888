@@ -95,7 +95,7 @@
 <td align="center" width="25%"><a href="https://github.com/crewAIInc/crewAI"><img src="https://github.com/crewAIInc.png?size=56" width="28" height="28" alt="crewAIInc"/><br/><b>crewAI</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="https://github.com/sharkdp/bat"><img src="https://github.com/sharkdp.png?size=56" width="28" height="28" alt="sharkdp"/><br/><b>bat</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>2</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/sharkdp/bat"><img src="https://github.com/sharkdp.png?size=56" width="28" height="28" alt="sharkdp"/><br/><b>bat</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/vuejs/core"><img src="https://github.com/vuejs.png?size=56" width="28" height="28" alt="vuejs"/><br/><b>core</b></a><br/><sub>★&nbsp;55k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/agno-agi/agno"><img src="https://github.com/agno-agi.png?size=56" width="28" height="28" alt="agno-agi"/><br/><b>agno</b></a><br/><sub>★&nbsp;44k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/trpc/trpc"><img src="https://github.com/trpc.png?size=56" width="28" height="28" alt="trpc"/><br/><b>trpc</b></a><br/><sub>★&nbsp;41k · 合并&nbsp;<b>3</b></sub></td>
@@ -149,18 +149,21 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;932 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;751 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;756 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
 
-<p align="center">代码合并 <b>140</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
+<p align="center">代码合并 <b>141</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
 
 <details>
 
 <summary><b>全部贡献</b>：代码合并：本人 PR 获合并 · 问题获修：本人报告或补丁获修复，未合并本人 PR · 成果不重复计数</summary>
 
 <br/>
+
+<p><code>2026-12-18</code> <img src="https://github.com/sharkdp.png?size=40" width="16" height="16" alt="sharkdp"/> <b>bat</b> · <a href="https://github.com/sharkdp/bat/pull/4248">Fix --wrap=word leaving trailing whitespace at line breaks</a></p>
+<!-- (https://github.com/sharkdp/bat/pull/4248) -->
 
 <p><code>2026-12-17</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1086">feat(diff): add viewport jump actions and bind H/L (#1082)</a></p>
 <!-- (https://github.com/agavra/tuicr/pull/1086) -->
