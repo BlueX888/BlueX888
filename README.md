@@ -102,7 +102,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/agentscope-ai/agentscope"><img src="https://github.com/agentscope-ai.png?size=56" width="28" height="28" alt="agentscope-ai"/><br/><b>agentscope</b></a><br/><sub>★&nbsp;38k · 合并&nbsp;<b>2</b> · 获修&nbsp;<b>3</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/pnpm/pnpm"><img src="https://github.com/pnpm.png?size=56" width="28" height="28" alt="pnpm"/><br/><b>pnpm</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>8</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/pnpm/pnpm"><img src="https://github.com/pnpm.png?size=56" width="28" height="28" alt="pnpm"/><br/><b>pnpm</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>9</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/jqlang/jq"><img src="https://github.com/jqlang.png?size=56" width="28" height="28" alt="jqlang"/><br/><b>jq</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/openai/openai-agents-python"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-python</b></a><br/><sub>★&nbsp;31k · 获修&nbsp;<b>1</b></sub></td>
 </tr>
@@ -149,18 +149,21 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;933 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;759 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;761 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
 
-<p align="center">代码合并 <b>141</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
+<p align="center">代码合并 <b>142</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
 
 <details>
 
 <summary><b>全部贡献</b>：代码合并：本人 PR 获合并 · 问题获修：本人报告或补丁获修复，未合并本人 PR · 成果不重复计数</summary>
 
 <br/>
+
+<p><code>2026-12-19</code> <img src="https://github.com/pnpm.png?size=40" width="16" height="16" alt="pnpm"/> <b>pnpm</b> · <a href="https://github.com/pnpm/pnpm/pull/19188">fix(napi): only resolve released platform packages</a></p>
+<!-- (https://github.com/pnpm/pnpm/pull/19188) -->
 
 <p><code>2026-12-18</code> <img src="https://github.com/sharkdp.png?size=40" width="16" height="16" alt="sharkdp"/> <b>bat</b> · <a href="https://github.com/sharkdp/bat/pull/4248">Fix --wrap=word leaving trailing whitespace at line breaks</a></p>
 <!-- (https://github.com/sharkdp/bat/pull/4248) -->
