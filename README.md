@@ -104,7 +104,7 @@
 <td align="center" width="25%"><a href="https://github.com/agentscope-ai/agentscope"><img src="https://github.com/agentscope-ai.png?size=56" width="28" height="28" alt="agentscope-ai"/><br/><b>agentscope</b></a><br/><sub>★&nbsp;38k · 合并&nbsp;<b>2</b> · 获修&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/pnpm/pnpm"><img src="https://github.com/pnpm.png?size=56" width="28" height="28" alt="pnpm"/><br/><b>pnpm</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>9</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/jqlang/jq"><img src="https://github.com/jqlang.png?size=56" width="28" height="28" alt="jqlang"/><br/><b>jq</b></a><br/><sub>★&nbsp;37k · 合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/openai/openai-agents-python"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-python</b></a><br/><sub>★&nbsp;31k · 获修&nbsp;<b>1</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/openai/openai-agents-python"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-python</b></a><br/><sub>★&nbsp;32k · 获修&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/mastra-ai/mastra"><img src="https://github.com/mastra-ai.png?size=56" width="28" height="28" alt="mastra-ai"/><br/><b>mastra</b></a><br/><sub>★&nbsp;30k · 获修&nbsp;<b>4</b></sub></td>
@@ -149,7 +149,7 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;935 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;789 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;792 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
