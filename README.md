@@ -85,7 +85,7 @@
 <tr>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/langgenius/dify"><img src="https://github.com/langgenius.png?size=56" width="28" height="28" alt="langgenius"/><br/><b>dify</b></a><br/><sub>★&nbsp;164k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/mui/material-ui"><img src="https://github.com/mui.png?size=56" width="28" height="28" alt="mui"/><br/><b>material-ui</b></a><br/><sub>★&nbsp;100k · 合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;96k · 合并&nbsp;<b>3</b></sub></td>
+<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;96k · 合并&nbsp;<b>4</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>servers</b></a><br/><sub>★&nbsp;93k · 获修&nbsp;<b>3</b></sub></td>
 </tr>
 <tr>
@@ -149,18 +149,21 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;935 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;795 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;796 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
 
-<p align="center">代码合并 <b>148</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
+<p align="center">代码合并 <b>149</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
 
 <details>
 
 <summary><b>全部贡献</b>：代码合并：本人 PR 获合并 · 问题获修：本人报告或补丁获修复，未合并本人 PR · 成果不重复计数</summary>
 
 <br/>
+
+<p><code>2026-12-25</code> <img src="https://github.com/infiniflow.png?size=40" width="16" height="16" alt="infiniflow"/> <b>ragflow</b> · <a href="https://github.com/infiniflow/ragflow/pull/24124">fix(agent): preserve Categorize routes when deriving the canvas graph</a></p>
+<!-- (https://github.com/infiniflow/ragflow/pull/24124) -->
 
 <p><code>2026-12-22</code> <img src="https://github.com/PrefectHQ.png?size=40" width="16" height="16" alt="PrefectHQ"/> <b>fastmcp</b> · <a href="https://github.com/PrefectHQ/fastmcp/pull/7409">fix(tasks): revalidate leg before inlining completed result</a></p>
 <!-- (https://github.com/PrefectHQ/fastmcp/pull/7409) -->
