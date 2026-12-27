@@ -109,8 +109,8 @@
 <tr>
 <td align="center" width="25%"><a href="https://github.com/mastra-ai/mastra"><img src="https://github.com/mastra-ai.png?size=56" width="28" height="28" alt="mastra-ai"/><br/><b>mastra</b></a><br/><sub>★&nbsp;30k · 获修&nbsp;<b>4</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/PrefectHQ/fastmcp"><img src="https://github.com/PrefectHQ.png?size=56" width="28" height="28" alt="PrefectHQ"/><br/><b>fastmcp</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>19</b> · 获修&nbsp;<b>5</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/microsoft/semantic-kernel"><img src="https://github.com/microsoft.png?size=56" width="28" height="28" alt="microsoft"/><br/><b>semantic-kernel</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/promptfoo/promptfoo"><img src="https://github.com/promptfoo.png?size=56" width="28" height="28" alt="promptfoo"/><br/><b>promptfoo</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/microsoft/semantic-kernel"><img src="https://github.com/microsoft.png?size=56" width="28" height="28" alt="microsoft"/><br/><b>semantic-kernel</b></a><br/><sub>★&nbsp;29k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/rollup/rollup"><img src="https://github.com/rollup.png?size=56" width="28" height="28" alt="rollup"/><br/><b>rollup</b></a><br/><sub>★&nbsp;26k · 合并&nbsp;<b>1</b></sub></td>
@@ -149,7 +149,7 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;937 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;794 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;793 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
