@@ -85,7 +85,7 @@
 <tr>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/langgenius/dify"><img src="https://github.com/langgenius.png?size=56" width="28" height="28" alt="langgenius"/><br/><b>dify</b></a><br/><sub>★&nbsp;164k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/mui/material-ui"><img src="https://github.com/mui.png?size=56" width="28" height="28" alt="mui"/><br/><b>material-ui</b></a><br/><sub>★&nbsp;100k · 合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;96k · 合并&nbsp;<b>4</b></sub></td>
+<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;96k · 合并&nbsp;<b>6</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>servers</b></a><br/><sub>★&nbsp;93k · 获修&nbsp;<b>3</b></sub></td>
 </tr>
 <tr>
@@ -139,7 +139,7 @@
 <tr>
 <td align="center" width="25%"><a href="https://github.com/modelcontextprotocol/rust-sdk"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>rust-sdk</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>2</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/openai/openai-agents-js"><img src="https://github.com/openai.png?size=56" width="28" height="28" alt="openai"/><br/><b>openai-agents-js</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>1</b> · 获修&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/agavra/tuicr"><img src="https://github.com/agavra.png?size=56" width="28" height="28" alt="agavra"/><br/><b>tuicr</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>14</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/agavra/tuicr"><img src="https://github.com/agavra.png?size=56" width="28" height="28" alt="agavra"/><br/><b>tuicr</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>18</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/UKGovernmentBEIS/inspect_ai"><img src="https://github.com/UKGovernmentBEIS.png?size=56" width="28" height="28" alt="UKGovernmentBEIS"/><br/><b>inspect_ai</b></a><br/><sub>★&nbsp;4k · 合并&nbsp;<b>2</b></sub></td>
 </tr>
 <tr>
@@ -149,18 +149,36 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;937 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;794 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;797 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
 
-<p align="center">代码合并 <b>149</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
+<p align="center">代码合并 <b>155</b> · 问题获修 <b>33</b> · 覆盖 <b>46</b> 个上游仓库</p>
 
 <details>
 
 <summary><b>全部贡献</b>：代码合并：本人 PR 获合并 · 问题获修：本人报告或补丁获修复，未合并本人 PR · 成果不重复计数</summary>
 
 <br/>
+
+<p><code>2026-12-28</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1109">fix(diff): correct hidden-context gap math for zero-count hunk sides</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1109) -->
+
+<p><code>2026-12-28</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1106">fix(all-files): honor repository-root ignore rules from a subdirectory</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1106) -->
+
+<p><code>2026-12-28</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1105">fix(pr): refresh read-only state on same-head reload (#1091)</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1105) -->
+
+<p><code>2026-12-28</code> <img src="https://github.com/agavra.png?size=40" width="16" height="16" alt="agavra"/> <b>tuicr</b> · <a href="https://github.com/agavra/tuicr/pull/1104">fix(review): keep whole-review marks across narrowed reloads (#1028)</a></p>
+<!-- (https://github.com/agavra/tuicr/pull/1104) -->
+
+<p><code>2026-12-28</code> <img src="https://github.com/infiniflow.png?size=40" width="16" height="16" alt="infiniflow"/> <b>ragflow</b> · <a href="https://github.com/infiniflow/ragflow/pull/24087">fix(parser): honor 7-bit HTML meta charset before UTF-8 fast path</a></p>
+<!-- (https://github.com/infiniflow/ragflow/pull/24087) -->
+
+<p><code>2026-12-28</code> <img src="https://github.com/infiniflow.png?size=40" width="16" height="16" alt="infiniflow"/> <b>ragflow</b> · <a href="https://github.com/infiniflow/ragflow/pull/24125">fix(parser): keep rowspan continuations aligned after ragged table gaps</a></p>
+<!-- (https://github.com/infiniflow/ragflow/pull/24125) -->
 
 <p><code>2026-12-25</code> <img src="https://github.com/infiniflow.png?size=40" width="16" height="16" alt="infiniflow"/> <b>ragflow</b> · <a href="https://github.com/infiniflow/ragflow/pull/24124">fix(agent): preserve Categorize routes when deriving the canvas graph</a></p>
 <!-- (https://github.com/infiniflow/ragflow/pull/24124) -->
