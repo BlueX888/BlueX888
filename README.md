@@ -90,7 +90,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/sveltejs/svelte"><img src="https://github.com/sveltejs.png?size=56" width="28" height="28" alt="sveltejs"/><br/><b>svelte</b></a><br/><sub>★&nbsp;91k · 合并&nbsp;<b>2</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=56" width="28" height="28" alt="bytedance"/><br/><b>deer-flow</b></a><br/><sub>★&nbsp;87k · 合并&nbsp;<b>31</b> · 获修&nbsp;<b>7</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=56" width="28" height="28" alt="bytedance"/><br/><b>deer-flow</b></a><br/><sub>★&nbsp;88k · 合并&nbsp;<b>31</b> · 获修&nbsp;<b>7</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/socketio/socket.io"><img src="https://github.com/socketio.png?size=56" width="28" height="28" alt="socketio"/><br/><b>socket.io</b></a><br/><sub>★&nbsp;63k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/crewAIInc/crewAI"><img src="https://github.com/crewAIInc.png?size=56" width="28" height="28" alt="crewAIInc"/><br/><b>crewAI</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
@@ -149,7 +149,7 @@
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;937 · 合并&nbsp;<b>4</b></sub></td>
 </tr>
 <tr>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;803 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;806 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="50%" colspan="2"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
