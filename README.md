@@ -85,12 +85,12 @@
 <tr>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/langgenius/dify"><img src="https://github.com/langgenius.png?size=56" width="28" height="28" alt="langgenius"/><br/><b>dify</b></a><br/><sub>★&nbsp;164k · 合并&nbsp;<b>3</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/mui/material-ui"><img src="https://github.com/mui.png?size=56" width="28" height="28" alt="mui"/><br/><b>material-ui</b></a><br/><sub>★&nbsp;100k · 合并&nbsp;<b>1</b></sub></td>
-<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;97k · 合并&nbsp;<b>8</b></sub></td>
+<td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/infiniflow/ragflow"><img src="https://github.com/infiniflow.png?size=56" width="28" height="28" alt="infiniflow"/><br/><b>ragflow</b></a><br/><sub>★&nbsp;98k · 合并&nbsp;<b>8</b></sub></td>
 <td align="center" width="25%"><img src="assets/spacer.png" width="100%" height="1" align="left" alt=""/><a href="https://github.com/modelcontextprotocol/servers"><img src="https://github.com/modelcontextprotocol.png?size=56" width="28" height="28" alt="modelcontextprotocol"/><br/><b>servers</b></a><br/><sub>★&nbsp;93k · 获修&nbsp;<b>3</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/sveltejs/svelte"><img src="https://github.com/sveltejs.png?size=56" width="28" height="28" alt="sveltejs"/><br/><b>svelte</b></a><br/><sub>★&nbsp;91k · 合并&nbsp;<b>2</b></sub></td>
-<td align="center" width="25%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=56" width="28" height="28" alt="bytedance"/><br/><b>deer-flow</b></a><br/><sub>★&nbsp;88k · 合并&nbsp;<b>31</b> · 获修&nbsp;<b>7</b></sub></td>
+<td align="center" width="25%"><a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/bytedance.png?size=56" width="28" height="28" alt="bytedance"/><br/><b>deer-flow</b></a><br/><sub>★&nbsp;89k · 合并&nbsp;<b>31</b> · 获修&nbsp;<b>7</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/socketio/socket.io"><img src="https://github.com/socketio.png?size=56" width="28" height="28" alt="socketio"/><br/><b>socket.io</b></a><br/><sub>★&nbsp;63k · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/crewAIInc/crewAI"><img src="https://github.com/crewAIInc.png?size=56" width="28" height="28" alt="crewAIInc"/><br/><b>crewAI</b></a><br/><sub>★&nbsp;62k · 合并&nbsp;<b>1</b></sub></td>
 </tr>
@@ -150,7 +150,7 @@
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://github.com/aksiksi/compose2nix"><img src="https://github.com/aksiksi.png?size=56" width="28" height="28" alt="aksiksi"/><br/><b>compose2nix</b></a><br/><sub>★&nbsp;936 · 合并&nbsp;<b>4</b></sub></td>
-<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;819 · 合并&nbsp;<b>1</b></sub></td>
+<td align="center" width="50%" colspan="2"><a href="https://github.com/rsi-gear/gear"><img src="https://github.com/rsi-gear.png?size=56" width="28" height="28" alt="rsi-gear"/><br/><b>gear</b></a><br/><sub>★&nbsp;820 · 合并&nbsp;<b>1</b></sub></td>
 <td align="center" width="25%"><a href="https://github.com/reportportal/client-Python"><img src="https://github.com/reportportal.png?size=56" width="28" height="28" alt="reportportal"/><br/><b>client-Python</b></a><br/><sub>★&nbsp;46 · 合并&nbsp;<b>1</b></sub></td>
 </tr>
 </table>
